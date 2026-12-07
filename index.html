@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Security Resources</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:wght@500&family=Inter:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d0e18);--ink:light-dark(#14110f,#ecebf3);--mute:light-dark(#5d6170,#a3a6b8);--line:light-dark(#e3e5ec,#262a3d);--ac:light-dark(#1d2bd8,#7d88ff);--acs:light-dark(#e9ebff,#1b2050)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif}
+.wrap{max-width:960px;margin:0 auto;padding:clamp(32px,6vw,72px) max(4vw,16px)}
+h1{font:500 clamp(34px,5vw,48px)/1.05 Spectral,Georgia,serif;letter-spacing:-.02em;margin:0}
+.lede{color:var(--mute);font-size:17px;max-width:60ch;margin:12px 0 36px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+.card{display:block;border:1px solid var(--line);border-radius:12px;padding:20px;text-decoration:none;color:inherit;transition:border-color .15s}
+.card:hover,.card:focus-visible{border-color:var(--ac);outline:none}
+.card h2{font:500 22px/1.15 Spectral,Georgia,serif;margin:0 0 6px}
+.card p{margin:0 0 12px;color:var(--mute);font-size:15px}
+.tags span{display:inline-block;font-size:12.5px;background:var(--acs);color:var(--ac);border-radius:4px;padding:2px 7px;margin:0 4px 4px 0}
+.dl{margin-top:10px;font-size:14px}.dl a{color:var(--ac)}
+footer{margin-top:48px;font-size:13px;color:var(--mute)}
+</style>
+</head>
+<body><div class="wrap">
+<h1>Security resources</h1>
+<p class="lede">Guides and reference pages for building hands-on security skills. Each one opens in your browser; no sign-in needed.</p>
+<div class="grid">
+<div class="card">
+<a href="prescup/" style="text-decoration:none;color:inherit"><h2>PresCup team challenges</h2>
+<p>All 190 President's Cup team challenges, sortable by domain, tools, techniques and difficulty, with a beginner Wireshark walkthrough.</p>
+<div class="tags"><span>Catalog</span><span>Walkthrough</span><span>Network forensics</span></div></a>
+<div class="dl"><a href="prescup/#guide">Go straight to the walkthrough</a> · <a href="prescup/prescup-team-challenges.csv">CSV</a> · <a href="prescup/transmission-control-problems-walkthrough.docx">Word</a></div>
+</div>
+</div>
+<footer>Challenge content comes from the public <a href="https://github.com/cisagov/prescup-challenges" style="color:inherit">cisagov/prescup-challenges</a> repository. Ratings and guides here are our own.</footer>
+</div></body></html>
